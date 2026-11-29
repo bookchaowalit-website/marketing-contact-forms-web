@@ -32,10 +32,7 @@ A portfolio visitor who wants to see the compose → inbox → read loop of a co
 ## Live URL and deploy state
 
 - Live: https://contact-forms.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-contact-forms-frontend` is deployed only by CLI (last production 2026-10-23, CLI
-  deploy of commit ae8f5c5, the Next 16.4.2 security patch) and its Git link names the old repository
-  `bookchaowalit/bookchaowalit-contact-forms-frontend`, so a push to `main` does not deploy. The live site lags
-  `main` (no Sentry, template MCP route) until the owner reconnects Vercel Git to this repository (owner action D9).
+- The Vercel project `bookchaowalit-contact-forms-frontend` is Git-linked to this repository (production branch `main`), so a push to `main` starts a production deploy (production updates once the build succeeds) (verified 2026-11-28 via the Vercel API). Production was at commit 5a8869a (deployed via Vercel Git; main HEAD 03948bb was ahead only by `docs/` commits) on that date.
   `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `marketing-contact-forms-web`, org
   `personal-yu0`).
 

@@ -4,7 +4,7 @@ A browser-only contact intake demo: write a note (name, email, subject, message)
 the inbox by New or Read, open a letter (which marks it Read), copy it as text or remove it. The inbox starts with one
 sample letter and is kept in this browser's localStorage.
 
-Live: https://contact-forms.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://contact-forms.bookchaowalit.com (Vercel Git deploy: a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## What it does not do
 
